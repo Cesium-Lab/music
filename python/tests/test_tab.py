@@ -1,7 +1,8 @@
 import pytest
 
-from cesium.music.tab.ascii import render, section_columns
-from cesium.music.tab.parser import Event, parse_song
+from cesium.music.tab.exporters.ascii import render, section_columns
+from cesium.music.tab.models import Event
+from cesium.music.tab.parser import parse_song
 
 SONG = {
     "title": "T",
@@ -152,17 +153,12 @@ def test_no_pm_line_without_palm_mute() -> None:
     assert "*" not in render(parse_song(SONG))
 
 
-def test_bare_flags() -> None:
+def test_bare_flag_rejected() -> None:
     import yaml
 
-    events = yaml.safe_load(
-        "[{shape: E5, beats: 1, palm_mute}, {shape: E5, beats: 1, mute},"
-        " {shape: E5, beats: 1, palm_mute: false}]"
-    )
-    a, b, c = parse_song({"sections": {"v": events}}).sections["v"]
-    assert a.palm_mute and not a.mute
-    assert b.mute and not b.palm_mute
-    assert not c.palm_mute
+    events = yaml.safe_load("[{shape: E5, beats: 1, palm_mute}]")
+    with pytest.raises(TypeError, match="palm_mute: true"):
+        parse_song({"sections": {"v": events}})
 
 
 @pytest.mark.parametrize(
@@ -189,3 +185,39 @@ def test_triplets_need_divisible_grid() -> None:
         section_columns([Event((0,) * 6, 1, 12)], 4)
     cols = section_columns([Event((0,) * 6, 1, 12)], 6)
     assert [c[0] for c in cols] == ["0", "-", "0", "-", "0", "-"]
+
+
+def test_alphatex_note_values() -> None:
+    from cesium.music.tab.exporters.alphatex import note_values
+
+    assert note_values(1.5) == [(4, True)]
+    assert note_values(5) == [(1, False), (4, False)]
+    assert note_values(0.5) == [(8, False)]
+
+
+def test_alphatex_render() -> None:
+    from cesium.music.tab.exporters.alphatex import render as tex
+
+    song = parse_song(
+        {
+            "title": "T",
+            "bpm": 160,
+            "tuning": "drop_d",
+            "sections": {
+                "verse": [
+                    {"shape": "D5", "beats": 1, "rhythm": 8, "palm_mute": True},
+                    {"shape": "Doct", "offset": 5, "beats": 2},
+                    {"rest": 0.5},
+                    {"string": 1, "fret": 12, "beats": 1.5},  # crosses the barline
+                ]
+            },
+            "arrangement": ["verse", "verse"],
+        }
+    )
+    out = tex(song)
+    assert "\\tempo 160" in out
+    assert "\\tuning (E4 B3 G3 D3 A2 D2)" in out
+    first, second = out.strip().splitlines()[-2:]
+    assert first.startswith('\\section "Verse" \\ro (0.6{pm} 0.5{pm} 0.4{pm}).8')
+    assert "(5.6 0.5{x} 5.4).2 r.8 (12.1).8 |" in first
+    assert second == "\\rc 2 (-.1).4 r.2{d}"

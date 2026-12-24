@@ -2,7 +2,7 @@
 
 from itertools import groupby
 
-from cesium.music.tab.parser import MUTED, TUNINGS, Event, Song
+from cesium.music.tab.models import MUTED, TUNINGS, Event, Song
 
 WIDTH = 66
 
@@ -41,7 +41,8 @@ def render_section(
 ) -> list[str]:
     """Tab lines for one section; measures_per_line=None puts it all on one line."""
     columns = section_columns(events, song.chars_per_beat)
-    per_measure = song.time_signature[0] * song.chars_per_beat
+    num, den = song.time_signature
+    per_measure = round(num * 4 / den * song.chars_per_beat)  # beats are quarters
     columns += [PAD] * (-len(columns) % per_measure)  # pad final measure
 
     # Each measure: leading filler, then columns padded to their widest cell.

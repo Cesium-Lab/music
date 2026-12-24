@@ -1,5 +1,5 @@
-title: My Song
-artist: Colin after hours
+title: Sugar We're Goin Down
+artist: Fall Out Boy
 bpm: 162
 time_signature: [4, 4]
 tuning: drop_d
@@ -11,7 +11,7 @@ sections:
     - {shape: D5, offset: 5, beats: 8, rhythm: eighth}
     - {shape: D5, offset: 9, beats: 8, rhythm: eighth}
     - {shape: D5, offset: 5, beats: 6, rhythm: eighth}
-    - {shape: D5, mute, beats: 2, rhythm: eighth}
+    - {shape: D5, mute: true, beats: 2, rhythm: eighth}
 
     - {shape: D5, offset: 0, beats: 2, rhythm: eighth}
     - {shape: Aoct, offset: 5, beats: 2, rhythm: eighth}
@@ -44,56 +44,56 @@ sections:
     - {shape: Aoct, offset: 7, beats: 4, rhythm: quarter}
 
   pre-chorus:
-  - {shape: D5, offset: 4, beats: 3, rhythm: eighth, palm_mute}
-  - {shape: D5, offset: 5, beats: 5, rhythm: eighth, palm_mute}
-  - {shape: D5, offset: 7, beats: 3, rhythm: eighth, palm_mute}
-  - {shape: D5, offset: 9, beats: 5, rhythm: eighth, palm_mute}
-  - {shape: D5, offset: 10, beats: 3, rhythm: eighth, palm_mute}
-  - {shape: D5, offset: 9, beats: 5, rhythm: eighth, palm_mute}
-  - {shape: D5, offset: 5, beats: 6, rhythm: eighth, palm_mute}
-  - {shape: D5, mute, beats: 2, rhythm: eighth}
+  - {shape: D5, offset: 4, beats: 3, rhythm: eighth, palm_mute: true}
+  - {shape: D5, offset: 5, beats: 5, rhythm: eighth, palm_mute: true}
+  - {shape: D5, offset: 7, beats: 3, rhythm: eighth, palm_mute: true}
+  - {shape: D5, offset: 9, beats: 5, rhythm: eighth, palm_mute: true}
+  - {shape: D5, offset: 10, beats: 3, rhythm: eighth, palm_mute: true}
+  - {shape: D5, offset: 9, beats: 5, rhythm: eighth, palm_mute: true}
+  - {shape: D5, offset: 5, beats: 6, rhythm: eighth, palm_mute: true}
+  - {shape: D5, mute: true, beats: 2, rhythm: eighth}
 
   chorus:
     - repeat: intro
 
   post-chorus:
-  - {shape: D5, offset: 4, beats: 2, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 4, beats: 2, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 4, beats: 0.5, rhythm: eighth}
-  - {shape: D5, offset: 4, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 4, beats: 0.5, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 4, beats: 0.5, rhythm: eighth}
-  - {shape: D5, offset: 4, beats: 0.25, rhythm: sixteenth, palm_mute}
-  - {shape: D5, offset: 5, beats: 0.25, rhythm: sixteenth, palm_mute}
+  - {shape: D5, offset: 4, beats: 0.25, rhythm: sixteenth, palm_mute: true}
+  - {shape: D5, offset: 5, beats: 0.25, rhythm: sixteenth, palm_mute: true}
 
-  - {shape: D5, offset: 5, beats: 2, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 5, beats: 2, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth}
-  - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 5, beats: 1, rhythm: quarter}
 
-  - {shape: D5, offset: 7, beats: 2, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 7, beats: 2, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
-  - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
-  - {shape: D5, offset: 7, beats: 0.25, rhythm: sixteenth, palm_mute}
-  - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth, palm_mute}
+  - {shape: D5, offset: 7, beats: 0.25, rhythm: sixteenth, palm_mute: true}
+  - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth, palm_mute: true}
 
-  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth, palm_mute}
-  - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth, palm_mute}
+  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth, palm_mute: true}
+  - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth, palm_mute: true}
   - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth}
-  - {shape: D5, offset: 9, beats: 1, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 1, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth}
-  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 9, beats: 1, rhythm: quarter}
 
-  - {shape: D5, offset: 10, beats: 2, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 10, beats: 2, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth}
-  - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth}
-  - {shape: D5, offset: 10, beats: 0.25, rhythm: sixteenth, palm_mute}
-  - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth, palm_mute}
+  - {shape: D5, offset: 10, beats: 0.25, rhythm: sixteenth, palm_mute: true}
+  - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth, palm_mute: true}
 
-  - {shape: D5, offset: 9, beats: 2, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 2, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth}
-  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth, palm_mute: true}
   - {shape: D5, offset: 9, beats: 1, rhythm: quarter}
 
   - {shape: D5, offset: 5, beats: 3}
