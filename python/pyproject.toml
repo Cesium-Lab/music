@@ -12,6 +12,7 @@ dependencies = ["numpy", "pyyaml"]
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff==0.17.3"]
+video = ["playwright"]  # then: playwright install webkit
 
 [tool.setuptools.packages.find]
 # PEP 420: no cesium/__init__.py; cesium.music is this distribution's subtree.

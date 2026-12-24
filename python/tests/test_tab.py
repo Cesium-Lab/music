@@ -236,3 +236,20 @@ def test_html_embeds_alphatex() -> None:
     tex = re.search(r"const TEX = (.*);\n", out).group(1)
     assert "</script" not in tex
     assert json.loads(tex.replace("<\\/", "</")) == alphatex.render(song)
+
+
+def test_alphatex_expand_repeats() -> None:
+    from cesium.music.tab.exporters.alphatex import render as tex
+
+    out = tex(parse_song(SONG), expand_repeats=True)
+    assert "\\ro" not in out and "\\rc" not in out
+    assert out.count('\\section "Verse"') == 2
+
+
+def test_video_page_embeds_song() -> None:
+    from cesium.music.tab.exporters.video import page_html
+
+    out = page_html(parse_song({**SONG, "bpm": 150}), width=1000)
+    assert "BPM = 150" in out
+    assert "left: 330px" in out  # playhead at a third of the width
+    assert "\\\\ro" not in out  # repeats written out for a linear timeline

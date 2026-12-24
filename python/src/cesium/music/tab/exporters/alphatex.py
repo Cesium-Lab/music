@@ -6,10 +6,9 @@ tied otherwise) and is split and tied across barlines.
 
 from itertools import groupby
 
-from cesium.music.tab.models import MUTED, TUNINGS, Event, Song
+from cesium.music.tab.models import MUTED, OCTAVES, TUNINGS, Event, Song
 
 INSTRUMENT = 30  # General MIDI distortion guitar
-OCTAVES = (2, 2, 3, 3, 3, 4)  # octave of each open string, low -> high
 # (length in beats, note denominator, dotted), longest first.
 NOTE_VALUES = [
     (4.0, 1, False), (3.0, 2, True), (2.0, 2, False), (1.5, 4, True), (1.0, 4, False),
@@ -84,7 +83,8 @@ def quote(s: str) -> str:
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def render(song: Song) -> str:
+def render(song: Song, expand_repeats: bool = False) -> str:
+    """expand_repeats writes repeated sections out in full instead of repeat signs."""
     num, den = song.time_signature
     bar_beats = num * 4 / den
     tuning = " ".join(
@@ -102,8 +102,12 @@ def render(song: Song) -> str:
         f"\\ts {num} {den}",
     ]
 
-    for name, group in groupby(song.arrangement):
-        count = len(list(group))
+    groups = (
+        [(name, 1) for name in song.arrangement]
+        if expand_repeats
+        else [(name, len(list(g))) for name, g in groupby(song.arrangement)]
+    )
+    for name, count in groups:
         bars = section_bars(song.sections[name], bar_beats)
         for i, bar in enumerate(bars):
             meta = []

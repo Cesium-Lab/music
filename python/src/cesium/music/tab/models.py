@@ -14,6 +14,7 @@ RHYTHMS: dict[str, float] = {
     "sixteenth": 0.25,
 }
 NOTES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
+OCTAVES = (2, 2, 3, 3, 3, 4)  # octave of each open string, low -> high
 
 MUTED = "x"  # fret entry for a dead string, shown as x on every strike
 Frets = tuple[int | str | None, ...]
