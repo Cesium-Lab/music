@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cesium-music"
+version = "0.1.0"
+description = "Music tools"
+requires-python = ">=3.12"
+dependencies = ["numpy"]
+# maybe "cesium-core", "cesium-gnc"
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff==0.17.3"]
+
+[tool.setuptools.packages.find]
+# PEP 420: no cesium/__init__.py; cesium.music is this distribution's subtree.
+where = ["src"]
+include = ["cesium.music", "cesium.music.*"]
+namespaces = true
+
+[tool.ruff.lint]
+extend-select = ["I", "F403", "RUF022"]
+ignore = ["E741", "RUF013", "B008"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["cesium"]
