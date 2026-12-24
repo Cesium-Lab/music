@@ -1,0 +1,108 @@
+title: My Song
+artist: Colin after hours
+bpm: 162
+time_signature: [4, 4]
+tuning: drop_d
+
+sections:
+
+  intro:
+    - {shape: D5, offset: 0, beats: 8, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 8, rhythm: eighth}
+    - {shape: D5, offset: 9, beats: 8, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 6, rhythm: eighth}
+    - {shape: D5, mute, beats: 2, rhythm: eighth}
+
+    - {shape: D5, offset: 0, beats: 2, rhythm: eighth}
+    - {shape: Aoct, offset: 5, beats: 2, rhythm: eighth}
+    - {shape: D5, offset: 0, beats: 2, rhythm: eighth}
+    - {shape: Aoct, offset: 5, beats: 2, rhythm: eighth}
+
+    - {shape: D5, offset: 5, beats: 2, rhythm: eighth}
+    - {shape: Aoct, offset: 5, beats: 2, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 2, rhythm: eighth}
+    - {shape: Aoct, offset: 5, beats: 2, rhythm: eighth}
+
+    - {shape: D5, offset: 9, beats: 2, rhythm: eighth}
+    - {shape: Aoct, offset: 9, beats: 2, rhythm: eighth}
+    - {shape: D5, offset: 9, beats: 2, rhythm: eighth}
+    - {shape: Aoct, offset: 9, beats: 2, rhythm: eighth}
+
+    - {shape: Dsus2, offset: 5, beats: 8, rhythm: whole}
+
+  verse:
+    - {rest: 32}
+
+    - {shape: Aoct, offset: 5, beats: 4, rhythm: quarter}
+    - {shape: Aoct, offset: 7, beats: 4, rhythm: quarter}
+    - {shape: Aoct, offset: 5, beats: 4, rhythm: quarter}
+    - {shape: Aoct, offset: 7, beats: 4, rhythm: quarter}
+
+    - {shape: Aoct, offset: 5, beats: 4, rhythm: quarter}
+    - {shape: Aoct, offset: 7, beats: 4, rhythm: quarter}
+    - {shape: Aoct, offset: 5, beats: 4, rhythm: quarter}
+    - {shape: Aoct, offset: 7, beats: 4, rhythm: quarter}
+
+  pre-chorus:
+  - {shape: D5, offset: 4, beats: 3, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 5, beats: 5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 7, beats: 3, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 10, beats: 3, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 5, beats: 6, rhythm: eighth, palm_mute}
+  - {shape: D5, mute, beats: 2, rhythm: eighth}
+
+  chorus:
+    - repeat: intro
+
+  post-chorus:
+  - {shape: D5, offset: 4, beats: 2, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 4, beats: 0.5, rhythm: eighth}
+  - {shape: D5, offset: 4, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 4, beats: 0.5, rhythm: eighth}
+  - {shape: D5, offset: 4, beats: 0.25, rhythm: sixteenth, palm_mute}
+  - {shape: D5, offset: 5, beats: 0.25, rhythm: sixteenth, palm_mute}
+
+  - {shape: D5, offset: 5, beats: 2, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth}
+  - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 5, beats: 1, rhythm: quarter}
+
+  - {shape: D5, offset: 7, beats: 2, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+  - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+  - {shape: D5, offset: 7, beats: 0.25, rhythm: sixteenth, palm_mute}
+  - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth, palm_mute}
+
+  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth, palm_mute}
+  - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth}
+  - {shape: D5, offset: 9, beats: 1, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth}
+  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 1, rhythm: quarter}
+
+  - {shape: D5, offset: 10, beats: 2, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth}
+  - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth}
+  - {shape: D5, offset: 10, beats: 0.25, rhythm: sixteenth, palm_mute}
+  - {shape: D5, offset: 9, beats: 0.25, rhythm: sixteenth, palm_mute}
+
+  - {shape: D5, offset: 9, beats: 2, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth}
+  - {shape: D5, offset: 9, beats: 0.5, rhythm: eighth, palm_mute}
+  - {shape: D5, offset: 9, beats: 1, rhythm: quarter}
+
+  - {shape: D5, offset: 5, beats: 3}
+  - {shape: D5, offset: 5, beats: 5}
+
+
+arrangement:
+  - intro
+  - verse
+  - pre-chorus
+  - chorus
+  - post-chorus

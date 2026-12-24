@@ -1,0 +1,28 @@
+# Frets are low E -> high e. null = string not played.
+standard:
+  E:  {frets: [0, 2, 2, 1, 0, 0]}
+  Em: {frets: [0, 2, 2, 0, 0, 0]}
+  A:  {frets: [null, 0, 2, 2, 2, 0]}
+  Am: {frets: [null, 0, 2, 2, 1, 0]}
+  D:  {frets: [null, null, 0, 2, 3, 2]}
+  E5: {frets: [0, 2, 2, null, null, null]}
+  A5: {frets: [null, 0, 2, 2, null, null]}
+  D5: {frets: [null, null, 0, 2, 3, null]}
+
+  Eoct: {frets: [0, x, 2, null, null, null]}
+  Aoct: {frets: [null, 0, x, 2, null, null]}
+
+drop_d:
+  E:  {frets: [2, 2, 2, 1, 0, 0]}
+  Em: {frets: [2, 2, 2, 0, 0, 0]}
+  A:  {frets: [null, 0, 2, 2, 2, 0]}
+  Am: {frets: [null, 0, 2, 2, 1, 0]}
+  D:  {frets: [0, 0, 0, 2, 3, 2]}
+  A5: {frets: [null, 0, 2, 2, null, null]}
+  D5: {frets: [0, 0, 0, null, null, null]}
+  Daug: {frets: [0, 1, 0, null, null, null]}
+  Dsus2: {frets: [0, 0, 2, null, null, null]}
+
+  Doct: {frets: [0, x, 0, null, null, null]}
+  Aoct: {frets: [null, 0, x, 2, null, null]}
+
