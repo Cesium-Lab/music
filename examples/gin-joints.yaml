@@ -1,0 +1,396 @@
+# Transcribed from user-supplied Songsterr screenshots, measures 1–105 only.
+# Song: Of All the Gin Joints in All the World — Patrick Stump distortion guitar.
+# beats = quarter-note beats. First source bar was 2/4; two beats of silence
+# were prepended, retaining the original muted eighth note at the end of bar 1.
+# Shape names refer to six strings, low to high (D A D G B E):
+#   D5:         [0, 0, 0, x, x, x]
+#   A5:         [x, 0, 2, 2, x, x]
+#   low_c_e:    [0, 1, 0, x, x, x]
+#   single_low_d: [0, x, x, x, x, x]
+#   single_a:   [x, 0, x, x, x, x]
+#   single_d:   [x, x, 0, x, x, x]
+#   single_g:   [x, x, x, 0, x, x]
+#   gd_dyad:    [x, x, 0, 2, x, x]
+#   da_dyad:    [0, 0, x, x, x, x]
+# The offset is added to each sounded string.
+# tie, slide_to, slide_out, and pull_off_to preserve visible technique marks;
+# these are optional extensions to the supplied example schema.
+# Measures 14 and 54 are blank in the screenshot: encoded as full-bar silence.
+# Measure 68 has a visible quarter note and rest; rest padded to complete 4/4.
+# Section names are organizational labels, not official source section markers.
+# Measures after 105 are not present in the supplied images.
+
+title: Of All the Gin Joints in All the World
+artist: Fall Out Boy
+bpm: 169
+time_signature: [4, 4]
+tuning: drop_d
+
+sections:
+
+  pickup:
+    # Measure 1
+    - {rest: 2}
+    - {rest: 1.5}
+    - {shape: D5, mute: true, beats: 0.5, rhythm: eighth}
+
+  main_riff:
+    # Measures 2, 6, 10, 46, 50
+    - {rest: 0.5}
+    - {shape: D5, offset: 3, beats: 1.5, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth, slide_to: 5}
+    - {shape: D5, offset: 5, beats: 1.5, rhythm: eighth}
+    # Measures 3, 7, 11, 47, 51
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth, slide_to: 7}
+    - {shape: D5, offset: 7, beats: 1.5, rhythm: eighth}
+    - {rest: 0.5}
+    - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth}
+    - {rest: 0.5}
+    - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth}
+    # Measures 4, 8, 12, 48, 52
+    - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth, tie: true}
+    - {shape: D5, offset: 3, beats: 1.5, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth, slide_to: 5}
+    - {shape: D5, offset: 5, beats: 1.5, rhythm: eighth}
+    # Measures 5, 9, 13, 49, 53
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth, slide_to: 7}
+    - {shape: D5, offset: 7, beats: 1.5, rhythm: eighth}
+    - {shape: single_low_d, offset: 0, beats: 1, rhythm: eighth, palm_mute: true}
+    - {shape: single_a, offset: 5, beats: 0.5, rhythm: eighth, pull_off_to: 3}
+    - {shape: single_a, offset: 3, beats: 0.5, rhythm: eighth}
+
+  blank_measure:
+    # Measures 14, 54
+    - {rest: 4}
+
+  verse_pickup:
+    # Measures 15, 55
+    - {rest: 2}
+    - {rest: 0.5}
+    - {shape: D5, offset: 2, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+    # Measures 16, 56
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {rest: 2}
+    - {rest: 1}
+    # Measures 17, 57
+    - {rest: 2}
+    - {rest: 0.5}
+    - {shape: D5, offset: 2, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+    # Measures 18, 58
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {rest: 2}
+    - {rest: 1}
+    # Measures 19, 59
+    - {rest: 2}
+    - {rest: 0.5}
+    - {shape: D5, offset: 2, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+
+  verse_riff:
+    # Measures 20, 28
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {rest: 0.5}
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    - {rest: 0.5}
+    - {shape: D5, offset: 5, beats: 1, rhythm: quarter}
+    - {shape: D5, offset: 2, beats: 0.5, rhythm: eighth}
+    # Measures 21, 29
+    - {shape: D5, offset: 2, beats: 3.5, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+    # Measures 22, 30
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {shape: D5, offset: 3, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 1.5}
+
+  verse_muted_riff:
+    # Measure 23
+    - {shape: D5, offset: 3, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 2, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+    # Measure 24
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {shape: D5, mute: true, beats: 3, rhythm: eighth}
+    # Measure 25
+    - {shape: D5, mute: true, beats: 2.5, rhythm: eighth}
+    - {shape: D5, offset: 2, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+    # Measure 26
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {shape: D5, mute: true, beats: 3, rhythm: eighth}
+    # Measure 27
+    - {shape: D5, mute: true, beats: 2.5, rhythm: eighth}
+    - {shape: D5, offset: 2, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+
+  pre_chorus:
+    # Measure 31
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 1, rhythm: eighth, palm_mute: true}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+    - {rest: 0.5}
+    - {rest: 0.5}
+    - {rest: 0.5}
+    - {rest: 0.5}
+
+  transition:
+    # Measures 32, 70
+    - {shape: D5, offset: 10, beats: 1, rhythm: eighth}
+    - {rest: 0.5}
+    - {rest: 1}
+    - {rest: 1}
+    - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth, slide_to: 5}
+    # Measures 33, 71
+    - {shape: D5, offset: 5, beats: 1, rhythm: eighth}
+    - {rest: 0.5}
+    - {rest: 2}
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth, slide_to: 7}
+    # Measures 34, 72
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    - {rest: 1}
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    # Measures 35, 73
+    - {rest: 1}
+    - {shape: D5, offset: 7, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 1, rhythm: quarter, slide_to: 10}
+    # Measures 36, 74
+    - {shape: D5, offset: 10, beats: 1, rhythm: eighth}
+    - {rest: 0.5}
+    - {rest: 1}
+    - {rest: 1}
+    - {shape: D5, offset: 10, beats: 0.5, rhythm: eighth, slide_to: 5}
+    # Measures 37, 75
+    - {shape: D5, offset: 5, beats: 1, rhythm: eighth}
+    - {rest: 0.5}
+    - {rest: 2}
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth, slide_to: 3}
+
+  chorus:
+    # Measure 38
+    - {shape: D5, offset: 3, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 3, rhythm: eighth, palm_mute: true}
+    # Measure 39
+    - {shape: D5, offset: 3, beats: 2.5, rhythm: eighth, palm_mute: true}
+    - {shape: D5, offset: 3, beats: 1.5, rhythm: eighth}
+    # Measure 40
+    - {shape: A5, offset: 3, beats: 4, rhythm: eighth}
+    # Measure 41
+    - {shape: D5, offset: 5, beats: 4, rhythm: eighth}
+    # Measure 42
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 7, beats: 1.5}
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    # Measure 43
+    - {shape: D5, offset: 7, beats: 2, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 1, rhythm: quarter}
+    # Measure 44
+    - {shape: A5, offset: 3, beats: 4, rhythm: eighth}
+    # Measure 45
+    - {shape: D5, offset: 5, beats: 2.5, rhythm: eighth}
+    - {shape: D5, mute: true, beats: 1.5, rhythm: eighth}
+
+  bridge_sustain:
+    # Measures 60, 62, 64
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {rest: 0.5}
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    - {rest: 0.5}
+    - {shape: D5, offset: 7, beats: 1, rhythm: quarter}
+    - {shape: low_c_e, offset: 2, beats: 0.5, rhythm: eighth}
+    # Measures 61, 63, 65
+    - {shape: low_c_e, offset: 2, beats: 4, tie: true}
+
+  bridge_build:
+    # Measure 66
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {shape: D5, offset: 3, beats: 3, rhythm: eighth, palm_mute: true}
+    # Measure 67
+    - {shape: D5, offset: 3, beats: 4, rhythm: eighth, palm_mute: true}
+    # Measure 68
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter, slide_out: down}
+    - {rest: 3}
+    # Measure 69
+    - {shape: single_low_d, offset: 2, beats: 0.75, palm_mute: true}
+    - {shape: single_low_d, offset: 2, beats: 0.75, palm_mute: true}
+    - {shape: single_low_d, offset: 2, beats: 0.75, palm_mute: true}
+    - {rest: 0.75}
+    - {rest: 0.75}
+    - {rest: 0.25}
+
+  chorus_variation:
+    # Measure 76
+    - {shape: D5, offset: 3, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 3, beats: 3, rhythm: eighth, palm_mute: true}
+    # Measure 77
+    - {shape: D5, offset: 3, beats: 2.5, rhythm: eighth, palm_mute: true}
+    - {shape: D5, offset: 3, beats: 1.5, rhythm: eighth}
+    # Measure 78
+    - {shape: A5, offset: 3, beats: 4, rhythm: eighth}
+    # Measure 79
+    - {shape: D5, offset: 5, beats: 4, rhythm: eighth}
+    # Measure 80
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 7, beats: 1.5}
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth}
+    - {shape: D5, offset: 7, beats: 0.5, rhythm: eighth}
+    # Measure 81
+    - {shape: D5, offset: 7, beats: 2, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 1, rhythm: eighth}
+    - {shape: D5, offset: 5, beats: 1, rhythm: quarter}
+    # Measure 82
+    - {shape: A5, offset: 3, beats: 4, rhythm: eighth}
+    # Measure 83
+    - {shape: D5, offset: 5, beats: 2, rhythm: eighth}
+    - {shape: D5, mute: true, beats: 1.5, rhythm: eighth}
+    - {shape: A5, offset: 0, beats: 0.5, rhythm: eighth}
+
+  bridge_chords:
+    # Measures 84, 86, 88
+    - {shape: A5, offset: 0, beats: 0.5, rhythm: eighth, tie: true}
+    - {shape: A5, offset: 0, beats: 0.5, rhythm: eighth}
+    - {rest: 0.5}
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {shape: D5, offset: 3, beats: 0.5, rhythm: eighth}
+    - {rest: 0.5}
+    - {shape: A5, offset: 3, beats: 0.5, rhythm: eighth}
+    # Measures 85, 87, 89
+    - {shape: A5, offset: 3, beats: 0.5, rhythm: eighth, tie: true}
+    - {shape: A5, offset: 3, beats: 0.5, rhythm: eighth}
+    - {rest: 0.5}
+    - {shape: D5, offset: 5, beats: 1, rhythm: quarter}
+    - {shape: D5, offset: 5, beats: 0.5, rhythm: eighth}
+    - {rest: 0.5}
+    - {shape: A5, offset: 0, beats: 0.5, rhythm: eighth}
+
+  bridge_build_short:
+    # Measure 90
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter}
+    - {shape: D5, offset: 3, beats: 3, rhythm: eighth, palm_mute: true}
+    # Measure 91
+    - {shape: D5, offset: 3, beats: 4, rhythm: eighth, palm_mute: true}
+
+  bridge_build_muted:
+    # Measure 92
+    - {shape: D5, offset: 3, beats: 1, rhythm: quarter, palm_mute: true}
+    - {shape: D5, offset: 3, beats: 3, rhythm: eighth, palm_mute: true}
+    # Measure 93
+    - {shape: D5, offset: 3, beats: 4, rhythm: eighth, palm_mute: true}
+
+  arpeggio:
+    # Measures 94, 98
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 2, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 2, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 2, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 2, beats: 0.5, rhythm: eighth, palm_mute: true}
+    # Measures 95, 99
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    # Measures 96, 100
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_a, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_a, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_a, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_a, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    # Measures 97, 101
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 2, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 4, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+
+  arpeggio_ending:
+    # Measure 102
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 2, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 2, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 2, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 2, beats: 0.5, rhythm: eighth, palm_mute: true}
+    # Measure 103
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth, palm_mute: true}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth, palm_mute: true}
+    # Measure 104 — crescendo
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth}
+    - {shape: single_d, offset: 3, beats: 0.5, rhythm: eighth}
+    - {shape: single_g, offset: 5, beats: 0.5, rhythm: eighth}
+    - {shape: gd_dyad, offset: 3, beats: 0.5, rhythm: eighth}
+    # Measure 105
+    - {shape: gd_dyad, offset: 3, beats: 1.5, rhythm: eighth}
+    - {shape: da_dyad, offset: 3, beats: 1, rhythm: eighth, palm_mute: true}
+    - {shape: gd_dyad, offset: 3, beats: 1, rhythm: quarter}
+    - {rest: 0.5}
+
+arrangement:
+  - pickup
+  - main_riff
+  - main_riff
+  - main_riff
+  - blank_measure
+  - verse_pickup
+  - verse_riff
+  - verse_muted_riff
+  - verse_riff
+  - pre_chorus
+  - transition
+  - chorus
+  - main_riff
+  - main_riff
+  - blank_measure
+  - verse_pickup
+  - bridge_sustain
+  - bridge_sustain
+  - bridge_sustain
+  - bridge_build
+  - transition
+  - chorus_variation
+  - bridge_chords
+  - bridge_chords
+  - bridge_chords
+  - bridge_build_short
+  - bridge_build_muted
+  - arpeggio
+  - arpeggio
+  - arpeggio_ending
