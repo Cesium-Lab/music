@@ -26,3 +26,17 @@ drop_d:
   Doct: {frets: [0, x, 0, null, null, null]}
   Aoct: {frets: [null, 0, x, 2, null, null]}
 
+  # Single-string shapes
+  single_low_d: {frets: [0, null, null, null, null, null]}
+  single_a:     {frets: [null, 0, null, null, null, null]}
+  single_d:     {frets: [null, null, 0, null, null, null]}
+  single_g:     {frets: [null, null, null, 0, null, null]}
+  single_b:     {frets: [null, null, null, null, 0, null]}
+  single_e:     {frets: [null, null, null, null, null, 0]}
+
+  # Dyads
+  gd_dyad: {frets: [null, null, 0, 2, null, null]}
+  da_dyad: {frets: [0, 0, null, null, null, null]}
+
+  # Compatibility alias for the song YAML
+  low_c_e: {frets: [0, 1, 0, null, null, null]}
