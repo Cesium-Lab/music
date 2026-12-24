@@ -221,3 +221,18 @@ def test_alphatex_render() -> None:
     assert first.startswith('\\section "Verse" \\ro (0.6{pm} 0.5{pm} 0.4{pm}).8')
     assert "(5.6 0.5{x} 5.4).2 r.8 (12.1).8 |" in first
     assert second == "\\rc 2 (-.1).4 r.2{d}"
+
+
+def test_html_embeds_alphatex() -> None:
+    import json
+    import re
+
+    from cesium.music.tab.exporters import alphatex
+    from cesium.music.tab.exporters.html import render as page
+
+    song = parse_song({**SONG, "title": "A </script> & B"})
+    out = page(song)
+    assert "<title>A &lt;/script&gt; &amp; B</title>" in out
+    tex = re.search(r"const TEX = (.*);\n", out).group(1)
+    assert "</script" not in tex
+    assert json.loads(tex.replace("<\\/", "</")) == alphatex.render(song)
